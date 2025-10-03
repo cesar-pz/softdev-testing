@@ -1,0 +1,51 @@
+<JoystickScreen>:
+    # Main "Change Screen" Button
+    ImageButton:
+        id: penguin_button
+        size_hint: None, None
+        size: 100, 100
+        center_x: root.width * 0.5
+        center_y: root.height * 0.5
+        on_release: root.switch_screen_main()
+        text: "Main Screen"
+        font_size: 25
+        center_x: self.parent.center_x
+        center_y: self.parent.center_y
+        halign: "center"
+        valign: "middle"
+        text_size: self.size
+        source: "./img.png"
+        press_count: 0
+
+    # Label for Buttons Pressed
+    Label:
+        id: buttons_pressed_text
+        text: "No Buttons Pressed"
+        font_size: 25
+        color: 0, 0, 0, 1  # black
+        size_hint_y: None
+        height: self.texture_size[1]
+        pos_hint: {"center_x": 0.5, "top": 1}
+        halign: "center"
+        valign: "middle"
+        text_size: self.width, None
+
+    # X Label
+    Label:
+        id: x
+        text: "X"
+        font_size: 20
+        color: 0, 0, 0, 1  # black
+        size_hint: None, None
+        size: self.texture_size
+        pos_hint: {"center_x": .1, "center_y": .95}
+
+    # Y Label
+    Label:
+        id: y
+        text: "Y"
+        font_size: 20
+        color: 0, 0, 0, 1  # black
+        size_hint: None, None
+        size: self.texture_size
+        pos_hint: {"center_x": .9, "center_y": .95}
